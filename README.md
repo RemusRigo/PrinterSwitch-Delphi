@@ -1,5 +1,5 @@
-# PrinterSwitch
-PrinterSwitch: a system tray tool to select the default printer (Delphi version)
+# Printer Switch
+Printer Switch: a system tray tool to select the default printer (Delphi version)
 
 
 
